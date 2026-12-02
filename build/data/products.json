@@ -24,8 +24,8 @@
         {"attr": "Format", "values": ["Group Training", "Private Training"]}
       ],
       "variants": [
-        {"combo": ["Reiki 1", "Group Training"], "price": 23000},
-        {"combo": ["Reiki 2", "Group Training"], "price": 28000},
+        {"combo": ["Reiki 1", "Group Training"], "price": 23000, "schedule": "Sunday, February 28, 2027 at Naturally Yoga, Saddle River"},
+        {"combo": ["Reiki 2", "Group Training"], "price": 28000, "schedule": "Sunday, March 21, 2027 at Naturally Yoga, Saddle River"},
         {"combo": ["Reiki 1", "Private Training"], "price": 33000},
         {"combo": ["Reiki 2", "Private Training"], "price": 38000}
       ]
@@ -35,7 +35,7 @@
       "name": "Reiki Master Training",
       "options": [{"attr": "Format", "values": ["Group Training", "Private Training"]}],
       "variants": [
-        {"combo": ["Group Training"], "price": 56000, "schedule": "Sunday, December 6, 2026 at Naturally Yoga, Saddle River"},
+        {"combo": ["Group Training"], "price": 56000, "schedule": "Sunday, April 11, 2027 at Naturally Yoga, Saddle River"},
         {"combo": ["Private Training"], "price": 66000}
       ]
     },
@@ -49,7 +49,7 @@
       "note": "With Eileen Alexander & Sheryl Edsall in West Milford, NJ. May 14 to 16, 2027.",
       "options": [{"attr": "Option", "values": ["Full Weekend", "Full Day Saturday", "Saturday Dinner & Kirtan", "Saturday Kirtan Only"]}],
       "variants": [
-        {"combo": ["Full Weekend"], "price": 74500, "schedule": "Friday, May 14, 5 pm to Sunday, May 16, 2027, noon, West Milford, NJ"},
+        {"combo": ["Full Weekend"], "price": 74500, "schedule": "Friday, May 14, 5 pm to Sunday, May 16, 2027, 1:30 pm, West Milford, NJ"},
         {"combo": ["Full Day Saturday"], "price": 28900, "schedule": "Saturday, May 15, 2027, 8:30 am to 9 pm, West Milford, NJ"},
         {"combo": ["Saturday Dinner & Kirtan"], "price": 8000, "schedule": "Saturday, May 15, 2027, 5:30 to 9 pm, West Milford, NJ"},
         {"combo": ["Saturday Kirtan Only"], "price": 5000, "schedule": "Saturday, May 15, 2027, 7 to 9 pm, West Milford, NJ"}
