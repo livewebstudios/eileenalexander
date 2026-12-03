@@ -159,7 +159,7 @@ Already final: `logoRGB.png` (414x74), `favicon.png`, `favicon.svg` (butterfly),
 - Canonicals and sitemap URLs use the trailing slash (`/about/`) because Netlify serves folder pages there and 301s the slashless form. This is a deliberate exception to the "no trailing slash" sitemap convention, so the sitemap never lists a URL that redirects.
 - JSON-LD on every page: `HealthAndBeautyBusiness`/`LocalBusiness` with address, phone, geo (40.9530, -74.2108) and areas served. Plus `Service`, `Product` (AggregateOffer/Offer), `Event`, `FAQPage`, `BreadcrumbList`, `Person` and `AboutPage` where they apply.
 - cart, checkout and thank-you are `noindex` and disallowed in `robots.txt`.
-- GA4 snippet is commented out in every `<head>`. Replace `G-XXXXXXXXXX` and uncomment at launch.
+- Google Tag Manager container GTM-WGS7CTFM is in every `<head>` (plus the noscript iframe after `<body>`). GA4 and other tags are managed in GTM, not in the HTML.
 
 ## Open items (owner: Jon)
 
